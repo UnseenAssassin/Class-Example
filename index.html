@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Study Space Finder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Campus Study Space Finder</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Spaces</a></li>
+                <li><a href="#">Map</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="search">
+            <h2>Find an Open Study Space</h2>
+            <form>
+                <label for="location">Location:</label>
+                <input type="text" id="location" name="location" placeholder="Enter building or area">
+                <label for="capacity">Capacity:</label>
+                <input type="number" id="capacity" name="capacity" min="1" placeholder="Number of seats">
+                <button type="submit">Search</button>
+            </form>
+        </section>
+        <section id="results">
+            <h2>Available Spaces</h2>
+            <!-- Results will be displayed here -->
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Campus Study Space Finder</p>
+    </footer>
+</body>
+</html>
